@@ -24,3 +24,9 @@ build/
 # OS files
 .DS_Store
 Thumbs.db
+
+
+# Model files
+*.pkl
+*.pt
+*.h5
