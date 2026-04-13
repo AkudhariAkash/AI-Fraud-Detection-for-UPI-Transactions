@@ -1,0 +1,11 @@
+venv
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+*.log
+.git
+.gitignore
+frontend_dashboard/node_modules
+frontend_dashboard/dist
+catboost_info

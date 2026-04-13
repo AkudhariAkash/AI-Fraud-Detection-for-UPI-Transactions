@@ -1,0 +1,26 @@
+# Environment files
+.env
+.env.*
+
+# Python virtual environment
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Node modules (if frontend)
+node_modules/
+
+# Build files
+dist/
+build/
+.next/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db

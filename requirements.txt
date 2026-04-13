@@ -1,0 +1,35 @@
+# Core
+fastapi
+uvicorn
+kafka-python
+requests
+redis
+psycopg2-binary
+
+# ML
+numpy
+pandas
+scikit-learn
+xgboost
+lightgbm
+catboost
+imbalanced-learn
+torch
+shap
+
+# Graph
+networkx
+python-louvain
+
+# GenAI
+google-genai
+
+# Monitoring
+prometheus-client
+
+# Others
+python-dotenv
+
+mlflow
+
+mlflow[extras]
